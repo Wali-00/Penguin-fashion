@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        .bebas {
+            font-family: "Bebas Neue", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <header class="bg-amber-100 py-12 md:py-24 px-6 md:px-16 lg:px-32">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="space-y-4 text-center md:text-left">
+                <h1 class="text-5xl md:text-7xl uppercase bebas">
+                    <span class="text-[#FABE4C]">Be the Penguins</span> <br>of Winter
+                </h1>
+                <p class="text-gray-700 max-w-md mx-auto md:mx-0">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                <button class="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 mt-4 py-4 px-9 rounded-xl uppercase text-white font-medium shadow-md hover:shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                    </svg>
+                    Buy Now
+                </button>
+            </div>
+            <div class="w-full max-w-md">
+                <img src="images/model.png" class="w-full h-auto object-cover" alt="Fashion Model">
+            </div>
+        </div>
+    </header>
+    
+    <main class="max-w-7xl mx-auto px-6 lg:px-8 my-16">
+        <section class="py-12">
+            <h3 class="bebas text-4xl md:text-5xl mb-10 text-center lg:text-left text-gray-800">Women Jackets</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-1.png" alt="Jacket 1" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Yellow Coat Jacket</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-2.png" alt="Jacket 2" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Ladies Jacket 2023</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-3.png" alt="Jacket 3" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Woman Leather Jacket</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="py-12">
+            <h3 class="bebas text-4xl md:text-5xl mb-10 text-center lg:text-left text-gray-800">Men Jackets</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-4.png" alt="Men Jacket 1" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Snowboard Jacket Mens</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-5.png" alt="Men Jacket 2" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Man Leather Jacket</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="bg-[#F1F1F1] p-5 rounded-2xl flex justify-center">
+                            <img src="images/jacket-6.png" alt="" class="h-64 object-contain">
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800 text-left">Man Casual Jacket</h4>
+                        <p class="text-gray-500 text-sm">Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="flex justify-between items-center mt-6">
+                        <h3 class="text-4xl font-black text-orange-400">$234</h3>
+                        <button class="flex items-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 active:from-green-500 active:via-teal-500 active:to-blue-500 transition-all duration-300 py-3 px-6 rounded-xl uppercase text-white font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                            </svg>
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        </footer>
+</body>
+</html>
